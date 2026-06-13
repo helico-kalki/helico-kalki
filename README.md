@@ -11,7 +11,7 @@
 
 🔅 6 years of experience in graphical design, started with making my own Minecraft Texture Packs, still only self-taught.
 
-🧭 Took part in a proseminar at the Hochschule für Philosophie Munich (University for Philosophy) at age 15.
+🧭 Took part in 3 philosophical proseminars at the Hochschule für Philosophie Munich at age 15 & 16.
 
 I code primarily to design my own apps, which is why I use AI much, but I start to really enjoy coding.
 
