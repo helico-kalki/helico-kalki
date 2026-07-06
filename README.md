@@ -1,25 +1,23 @@
-🎨 More of a designer than developer
+\- More of a designer than developer \- 
 
 📍 Germany 🇩🇪
 
-### 🥁 Interests:
+**->** 7 years of experience in graphical design, started with making my own Minecraft Texture Packs, still only self-taught.
 
-- Art (Paintings, Sculptures, Literature, Music)
+**->** I code primarily to design my own apps, which is why I use AI much, but I start to really enjoy coding.
+
+**->** Currently, I only code with Python. When my skills are sharpened enough though, I want to start with Web Development. I definetly have enough ideas.
+
+## Interests:
+
+- Art (all directions)
 - Design
-- Philosophy
-- Theology
+- Philosophy (already studied as a teenager, pretty much grew up with it)
+- Theology/Philosophy of Religion
+- I'm super flexible with interests though, I could literally have a new one next hour, kind of depends on my YouTube feed.
 
-🔅 6 years of experience in graphical design, started with making my own Minecraft Texture Packs, still only self-taught.
+## Skills:
 
-🧭 Took part in 3 philosophical proseminars at the Hochschule für Philosophie Munich at age 15 & 16.
-
-I code primarily to design my own apps, which is why I use AI much, but I start to really enjoy coding.
-
-Currently, I only code with Python. When my skills are sharpened enough, I want to start with Web Development.
-
-## 🔮 Skills:
-
-- Development: Python (Base level), Project Euler (10 solved)
-- CAD: Fusion360 (Intermediate)
+- Development: Python (Base level), Project Euler (10 solved out of like 15 tried, yeah, I'm dumb)
 - Graphical design: paint.net (Advanced)
-- 3D-Printing: Cura (Intermediate)
+- 3D-Printing: Cura (Intermediate), Fusion360 (Intermediate)
